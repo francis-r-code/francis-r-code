@@ -5,6 +5,7 @@ I am a Python programmer and aspiring **AI/ML engineer** with additional skills 
 )](https://www.linkedin.com/in/francis-repato/)
 
 ![Francis R's GitHub Stats](./profile/stats.svg)
+![Francis R's Top Languages](./profile/top-langs.svg)
 
 ## Tech Stack
 
