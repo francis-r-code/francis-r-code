@@ -40,13 +40,13 @@ I am a Python programmer and aspiring **AI/ML engineer** with additional skills 
 
 1. **[50 Python Projects](https://github.com/francis-r-code/50-Python-Projects)** *(October 2026 - Present)*: A mega
    project where I aim to complete at least one small Python project a week until I complete 50 projects in order to
-   grow my Python skills. **(In Progress: 9/50 Completed)**
+   grow my Python skills. **(In Progress: 10/50 Completed)**
     *
-   **[Height and Weight Predictor](https://github.com/francis-r-code/50-Python-Projects/tree/main/project-9-Height-and-Weight-Predictor)**:
+   **[Height and Weight Predictor](https://github.com/francis-r-code/50-Python-Projects/tree/main/project-09-Height-and-Weight-Predictor)**:
    Trained a linear regression model using Scikit-Learn to predict a person's weight given their height, and evaluated
    model accuracy using built-in functions and Matplotlib visualization *(Python, Matplotlib, Pandas, Numpy,
    Scikit-Learn)*.
-    * **[U.S. Debt Graph](https://github.com/francis-r-code/50-Python-Projects/tree/main/project-7-US-Debt-Graph)**:
+    * **[U.S. Debt Graph](https://github.com/francis-r-code/50-Python-Projects/tree/main/project-07-US-Debt-Graph)**:
       Called the U.S. Treasury API and parsed returned JSON data to visualize U.S. Public Debt over the years on a
       custom formatted Matplotlib graph *(Python, Matplotlib, Pandas, Requests)*.
 2. **[Marlowby - BPA Website Design Team Competition](https://github.com/francis-r-code/marlowby)** *(September 2026 -
